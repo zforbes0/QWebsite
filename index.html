@@ -84,24 +84,193 @@
 		</script>
 		<style>
 
+		/* Scroll panel backgrounds replacing white panels */
+		.container.style1 > .wrapper,
+		.container.default > .wrapper,
+		.container.columns > .wrapper {
+			background-color: transparent !important;
+			background-image: url('assets/images/Scroll Panels.png') !important;
+			background-size: 100% 100% !important;
+			background-repeat: no-repeat !important;
+			background-position: center !important;
+			border: none !important;
+			box-shadow: none !important;
+			width: 72rem !important;
+			max-width: 95vw !important;
+			position: relative !important;
+			left: 50% !important;
+			transform: translateX(-50%) !important;
+			margin: 0 !important;
+		}
+
+		/* Make the footer scroll taller to accommodate all content */
+		#container08 > .wrapper {
+			min-height: 50rem !important;
+			padding-top: 6rem !important; /* Add top padding to avoid rolled part */
+			padding-bottom: 6rem !important;
+		}
+
+		/* Extend the gallery scrolls */
+		#container03 > .wrapper {
+			background-image: url('assets/images/Scroll Panels.png') !important;
+			background-size: 100% 100% !important;
+			position: relative !important;
+			left: 50% !important;
+			transform: translateX(-50%) !important;
+			width: 72rem !important;
+			padding-top: 4rem !important; /* Add top padding to avoid rolled part */
+			padding-bottom: 10rem !important; /* Further extended bottom padding for gallery scroll */
+		}
+		#container03b > .wrapper {
+			background-image: url('assets/images/Scroll Panels.png') !important;
+			background-size: 100% 100% !important;
+			position: relative !important;
+			left: 50% !important;
+			transform: translateX(-50%) !important;
+			width: 72rem !important;
+			padding-top: 8rem !important; /* Further extended top padding for testimonials scroll */
+			padding-bottom: 12rem !important; /* Further extended bottom padding for testimonials scroll */
+		}
+
+		/* Remove any white backgrounds from inner elements */
+		.container > .wrapper > .inner {
+			background: transparent !important;
+			background-color: transparent !important;
+			max-width: 50rem !important; /* Reduce content width to original */
+			margin: 0 auto !important; /* Center the content */
+			padding: 4rem 3rem !important; /* Add padding inside content area */
+			text-align: left !important; /* Reset text alignment for content */
+		}
+
+		/* Override width constraints for gallery container to maintain 3x3 grid */
+		#container03b > .wrapper > .inner {
+			max-width: none !important; /* Remove width constraint for gallery */
+			padding: 4rem 6rem !important; /* Adjust padding for gallery */
+		}
+
+		/* Center the video content in container03 */
+		#container03 > .wrapper > .inner {
+			text-align: center !important; /* Center the video content */
+		}
+		#container03 #video01 {
+			text-align: center !important; /* Ensure video is centered */
+		}
+
+		/* Reduce space between "Gallery" heading and video */
+		#container03 h2#text04 {
+			margin-bottom: 0.5rem !important; /* Reduce space below Gallery heading */
+		}
+		#container03 #video01 {
+			margin-top: 0 !important; /* Remove top margin from video */
+		}
+
+		/* Extend the loot chest scrolls above footer */
+		#container07 > .wrapper {
+			background-image: url('assets/images/Scroll Panels.png') !important;
+			background-size: 100% 100% !important;
+			position: relative !important;
+			left: 50% !important;
+			transform: translateX(-50%) !important;
+			width: 72rem !important;
+			padding-top: 12rem !important; /* Further extended top padding (2.5 inches) */
+			padding-bottom: 14rem !important; /* Extra extended bottom padding for first loot chest */
+		}
+		#container07b > .wrapper {
+			background-image: url('assets/images/Scroll Panels.png') !important;
+			background-size: 100% 100% !important;
+			position: relative !important;
+			left: 50% !important;
+			transform: translateX(-50%) !important;
+			width: 72rem !important;
+			padding-top: 12rem !important; /* Further extended top padding (2.5 inches) */
+			padding-bottom: 10rem !important; /* Further extended bottom padding (2.5 inches) */
+		}
+
+		/* Ensure header scroll is also centered and override desktop styling */
+		@media (min-width: 768px) {
+			#container01.container > .wrapper {
+				background-image: url('assets/images/Scroll Panels.png') !important;
+				background-size: 100% 100% !important;
+				position: relative !important;
+				left: 50% !important;
+				transform: translateX(-50%) !important;
+				width: 72rem !important;
+				max-width: none !important; /* Override desktop max-width */
+				margin: 0 !important; /* Override desktop margin */
+				padding-top: 12rem !important; /* Extended top padding by half inch */
+				padding-bottom: 14rem !important; /* Extended bottom padding by one inch */
+			}
+		}
+		#container01 > .wrapper {
+			background-image: url('assets/images/Scroll Panels.png') !important;
+			background-size: 100% 100% !important;
+			position: relative !important;
+			left: 50% !important;
+			transform: translateX(-50%) !important;
+			width: 72rem !important;
+			max-width: none !important; /* Override desktop max-width */
+			margin: 0 !important; /* Override desktop margin */
+			padding-top: 12rem !important; /* Extended top padding by half inch */
+			padding-bottom: 14rem !important; /* Extended bottom padding by one inch */
+		}
+
+		/* Center the testimonials slideshow content */
+		#slideshow01,
+		#slideshow01 .content {
+			text-align: center !important;
+		}
+
+		/* Reduce space between "Testimonials" heading and slideshow */
+		#container03b h2#text24 {
+			margin-bottom: 0 !important; /* Remove bottom margin */
+			margin-top: 3.5rem !important; /* Add even more space above testimonials heading */
+			padding-bottom: 1.5rem !important; /* Add padding below testimonials heading */
+		}
+		#container03b #slideshow01 {
+			margin-top: 0 !important; /* Remove top margin */
+			padding-top: 0 !important; /* Remove padding */
+		}
+
+		/* Adjust text colors for readability on parchment */
+		.container p,
+		.container h1,
+		.container h2,
+		.container h3,
+		.container label {
+			color: #2c1810 !important; /* Dark brown for better contrast on parchment */
+		}
+
+		/* Add white outline to all headers for better visibility on scroll backgrounds */
+		.container h1,
+		.container h2,
+		.container h3 {
+			text-shadow: 1px 1px 0 white, -1px -1px 0 white, 1px -1px 0 white, -1px 1px 0 white !important;
+		}
+
+		/* Add white outline to loot chest text */
+		#text08 {
+			text-shadow: 1px 1px 0 white, -1px -1px 0 white, 1px -1px 0 white, -1px 1px 0 white !important;
+		}
+
+		/* Center the About Us section and main heading */
+		#text01,
+		#text06,
+		#text07 {
+			text-align: center !important;
+		}
+
+		/* Make form inputs semi-transparent to blend with scroll */
+		.container input[type="text"],
+		.container input[type="email"],
+		.container input[type="tel"],
+		.container textarea,
+		.container select {
+			background-color: rgba(255, 255, 255, 0.7) !important;
+			border: 1px solid #8b6f3a !important;
+		}
+
 		/* Desktop-only condensed layout for first panel */
 		@media (min-width: 768px) {
-			/* Force center alignment for footer text */
-			#container08 #text14 {
-				text-align: center !important;
-				margin-left: auto !important;
-				margin-right: auto !important;
-			}
-			#container08 #text14 span.p {
-				text-align: center !important;
-				display: block !important;
-				margin-left: auto !important;
-				margin-right: auto !important;
-			}
-			/* Reduce side padding in footer panel to minimize white space */
-			#container08 .wrapper > .inner {
-				--padding-horizontal: 2rem !important;
-			}
 			/* Reduce padding and margins in container01 */
 			#container01.container {
 				padding: 1rem !important;
@@ -237,7 +406,7 @@
 											ondragstart="return false;" />
 									</span>
 								</div>
-								<h1 id="text01">Mind&amp;MaterialStudio - Custom Handcrafted Gifts</h1>
+								<h1 id="text01">Where Creativity Takes Shape</h1>
 								<h2 id="text06">About Us</h2>
 								<p id="text07" class="style3">We create custom, handcrafted products that blend creativity, technology, and heart. From D&amp;D deck boxes and engraved keepsakes to pet-themed gifts and anime-inspired art; every piece is made with care and personality. Whether you're celebrating a beloved pet, your RPG character, or a fandom you love—we're here to turn meaningful moments into one-of-a-kind creations!</p>
 								<h2 id="text25">Services</h2>
@@ -261,7 +430,7 @@
 								<hr id="divider04">
 								<p id="text03">In need of something totally unique? Whether you're a gamer, maker, or just love cool stuff, we'll help bring your vision to life!</p>
 								<div style="text-align: center; margin: 2rem 0;">
-									<a href="#embed04" class="button n01" role="button" style="display: inline-block; padding: 1rem 2rem; background: #F0BD07; color: #000; text-decoration: none; border-radius: 8px; font-weight: bold;"><img src="assets/images/clipboard.png" alt="Clipboard" style="width: 24px; height: 24px; margin-right: 8px; vertical-align: middle; background: transparent; border: none;"><span class="label">Order Form</span></a>
+									<a href="#form02" class="button n01" role="button" style="display: inline-block; padding: 1rem 2rem; background: #F0BD07; color: #000; text-decoration: none; border-radius: 8px; font-weight: bold;"><img src="assets/images/clipboard.png" alt="Clipboard" style="width: 24px; height: 24px; margin-right: 8px; vertical-align: middle; background: transparent; border: none;"><span class="label">Order Form</span></a>
 								</div>
 							</div>
 						</div>
@@ -275,6 +444,12 @@
 									<video class="player" src="assets/videos/video01.mp4" poster="assets/videos/video01_poster.jpg" preload="auto" playsinline webkit-playsinline autoplay muted loop controls></video>
 									</div>
 								</div>
+							</div>
+						</div>
+					</div>
+					<div id="container03b" class="container default">
+						<div class="wrapper">
+							<div class="inner">
 								<div id="gallery01" class="gallery full">
 									<div class="inner">
 										<ul>
@@ -548,7 +723,6 @@
 									/*]]>*/
 									</script>
 								</div>
-								<hr id="divider03">
 								<div id="embed03">
 									<div id='product-component-1750048720632'></div>
 									<script type="text/javascript">
@@ -685,7 +859,12 @@
 									/*]]>*/
 									</script>
 								</div>
-								<hr id="divider02">
+							</div>
+						</div>
+					</div>
+					<div id="container07b" class="style1 container default">
+						<div class="wrapper">
+							<div class="inner">
 								<div id="embed02">
 									<div id='product-component-1750047252517'></div>
 									<script type="text/javascript">
@@ -962,59 +1141,75 @@
 							</div>
 						</div>
 					</div>
-					<div id="container08" class="style1 container default">
+					<div id="container08" class="container columns">
 						<div class="wrapper">
-							<div class="inner" style="text-align: center;">
-								<h2 id="text_form_title">Get in Touch</h2>
-								<p id="text_form_desc">Got questions? Need help with a custom idea or an order you already placed?<br />We're here to help! Use the form below to reach out and we'll get back to you ASAP.</p>
-								<form id="contact_form" action="#" method="post">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" required />
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="email" name="email" id="email" required />
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="4" required></textarea>
-									</div>
-									<div class="actions">
-										<input type="submit" value="Send Message" />
-									</div>
-								</form>
-								<p id="text14" class="style1" style="text-align: center !important;"><span class="p">Business Hours<br />Monday – Friday: 9:00 AM – 6:00 PM<br />Saturday – Sunday: Closed</span></p>
-								<h2 id="text02" style="text-align: center !important;">Thank you</h2>
-								<p id="text11" style="text-align: center !important;"><span class="p">Need to reach us fast?<br />📞 Tap below to call or text:</span></p>
-								<p id="text10" style="text-align: center !important;">Follow us on social media!</p>
-								<ul id="icons01" class="icons">
-									<li>
-										<a class="n01" href="https://www.facebook.com/share/18df7hgoDZ/" role="button">
-											<svg aria-labelledby="icons01-icon-1-title"><title id="icons01-icon-1-title">Facebook</title><use xlink:href="assets/icons.svg#facebook"></use></svg>
-											<span class="label">Facebook</span>
-										</a>
-									</li><li>
-										<a class="n02" href="mailto:q@mindandmaterialstudio.com?subject=Custom%20Order%20Inquiry&body=Hi%20Mind%20%26%20Material%20Studio%2C%0A%0AI%27m%20interested%20in%20ordering%20a..." role="button">
-											<svg aria-labelledby="icons01-icon-2-title"><title id="icons01-icon-2-title">Email</title><use xlink:href="assets/icons.svg#email"></use></svg>
-											<span class="label">Email</span>
-										</a>
-									</li>
-								</ul>
-								<ul id="buttons09" class="buttons">
-									<li>
-										<a href="sms:+12624968740" class="button n01" role="button"><svg aria-labelledby="buttons09-icon-1-title"><title id="buttons09-icon-1-title">Mobile</title><use xlink:href="assets/icons.svg#mobile"></use></svg><span class="label">Call or Text</span></a>
-									</li>
-								</ul>
-								<ul id="buttons07" class="buttons">
-									<li>
-										<a href="#" class="button n01" role="button"><svg aria-labelledby="buttons07-icon-1-title"><title id="buttons07-icon-1-title">Arrow Up</title><use xlink:href="assets/icons.svg#arrow-up"></use></svg><span class="label">Back to Top</span></a>
-									</li>
-								</ul>
+							<div class="inner">
+								<div>
+									<h2 id="text05">Orders/<span style="white-space: nowrap;">Inquiries:</span> Get in Touch</h2>
+									<p id="text12"><span class="p">Got questions? Need help with a custom idea or an order you already placed?<br />We're here to help! Use the form below to reach out and we'll get back to you ASAP.</span></p>
+									<form id="form02" method="post" action="#" enctype="multipart/form-data">
+										<div class="inner">
+											<div class="field">
+											<label for="form02-name">Name</label>			<input type="text" name="name" id="form02-name" placeholder="" maxlength="128" required />
+											</div>
+											<div class="field">
+											<label for="form02-email">Email</label>			<input type="email" name="email" id="form02-email" placeholder="" maxlength="128" required />
+											</div>
+											<div class="field">
+											<label for="form02-phone">Phone Number</label>			<input type="tel" name="phone" id="form02-phone" placeholder="" maxlength="20" />
+											</div>
+											<div class="field">
+											<label for="form02-message">Message</label>			<textarea data-gramm_editor="false" name="message" id="form02-message" placeholder="" maxlength="16384" required></textarea>
+											</div>
+											<div class="field">
+											<label for="form02-files">Attach Files (designs, images, etc.)</label>			<input type="file" name="files" id="form02-files" multiple accept="image/*,.pdf,.doc,.docx,.txt" />
+											</div>
+											<div class="actions">
+												<button type="submit">Send Message</button>
+											</div>
+										</div>
+										<input type="hidden" name="id" value="form02" />
+									</form>
+								</div>
+								<div>
+									<p id="text14" class="style1"><span class="p">Business Hours<br />Monday – Friday: 9:00 AM – 5:00 PM<br />Saturday – Sunday: Closed</span></p>
+									<h2 id="text02">Thank you</h2>
+									<p id="text11"><span class="p">Need to reach us fast?<br />📞 Tap below to call or text:</span></p>
+									<p id="text10">Follow us on social media!</p>
+									<ul id="icons01" class="icons">
+										<li>
+											<a class="n01" href="https://www.facebook.com/share/18df7hgoDZ/" role="button">
+												<svg aria-labelledby="icons01-icon-1-title"><title id="icons01-icon-1-title">Facebook</title><use xlink:href="assets/icons.svg#facebook"></use></svg>
+												<span class="label">Facebook</span>
+											</a>
+										</li><li>
+											<a class="n02" href="mailto:q@mindandmaterialstudio.com?subject=Custom%20Order%20Inquiry&body=Hi%20Mind%20%26%20Material%20Studio%2C%0A%0AI%27m%20interested%20in%20ordering%20a..." role="button">
+												<svg aria-labelledby="icons01-icon-2-title"><title id="icons01-icon-2-title">Email</title><use xlink:href="assets/icons.svg#email"></use></svg>
+												<span class="label">Email</span>
+											</a>
+										</li>
+									</ul>
+									<ul id="buttons09" class="buttons">
+										<li>
+											<a href="sms:+12624968740" class="button n01" role="button"><svg aria-labelledby="buttons09-icon-1-title"><title id="buttons09-icon-1-title">Mobile</title><use xlink:href="assets/icons.svg#mobile"></use></svg><span class="label">Call or Text</span></a>
+										</li>
+									</ul>
+									<ul id="buttons07" class="buttons">
+										<li>
+											<a href="#" class="button n01" role="button"><svg aria-labelledby="buttons07-icon-1-title"><title id="buttons07-icon-1-title">Arrow Up</title><use xlink:href="assets/icons.svg#arrow-up"></use></svg><span class="label">Back to Top</span></a>
+										</li>
+									</ul>
+								</div>
 							</div>
 						</div>
 					</div>
-					<p id="text16" class="style2"><span class="p">Privacy Policy<br />Effective Date: September 19, 2024</span><span class="p">At Mind &amp; Matter Studio, your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your personal information when you interact with our website and services.</span><span class="p">1. Information We Collect<br />We collect personal information when you fill out forms on our site. This may include:<br />• Name<br />• Email address<br />• Message details or custom request information</span><span class="p">2. How We Use Your Information<br />We use your information only to:<br />• Respond to your questions<br />• Process and fulfill orders<br />• Communicate about project updates</span><span class="p">We do NOT sell or share your personal information with third parties, except when needed for services like PayPal.</span><span class="p">3. Third-Party Services<br />We use the following platforms:<br />• Carrd.co (website platform)<br />• PayPal (for payment processing)</span><span class="p">Each of these services has its own privacy policies.</span><span class="p">4. Cookies and Tracking<br />We do NOT use cookies, analytics tracking, or advertising pixels.</span><span class="p">5. Your Rights<br />You may request that we:<br />• Correct your personal information<br />• Remove your information from our records</span><span class="p">6. Contact<br />If you have any questions about this policy, please reach out:</span><span class="p">Mind &amp; Matter Studio<br />[q@mindandmaterialstudio.com]<br />[262-496-8740]</span></p>
+					<div id="footer-links" style="text-align: center; padding: 2rem 0; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 2rem;">
+						<p style="margin: 0; font-size: 0.9rem; color: #999;">
+							© 2024 Mind & Material Studio. All rights reserved. |
+							<a href="privacy-policy.html" style="color: #F0BD07; text-decoration: none;">Privacy Policy</a> |
+							<a href="cookie-policy.html" style="color: #F0BD07; text-decoration: none;">Cookie Policy</a>
+						</p>
+					</div>
 				</div>
 			</div>
 		</div>
