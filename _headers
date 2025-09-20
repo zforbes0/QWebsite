@@ -1,0 +1,100 @@
+# _headers file for Netlify/Vercel deployment
+# This file configures HTTP headers for static site hosting platforms
+
+# Global headers for all files
+/*
+  # Security headers
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  X-XSS-Protection: 1; mode=block
+  Referrer-Policy: strict-origin-when-cross-origin
+
+  # Content Security Policy (adjust based on actual site requirements)
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'
+
+  # Performance headers
+  X-DNS-Prefetch-Control: on
+
+  # Remove server information
+  Server: ""
+
+# Cache control for different file types
+
+# HTML files - short cache (1 day)
+/*.html
+  Cache-Control: public, max-age=86400
+
+# CSS and JS files - medium cache (1 week)
+/*.css
+  Cache-Control: public, max-age=604800
+
+/*.js
+  Cache-Control: public, max-age=604800
+
+# Images - long cache (1 month)
+/*.jpg
+  Cache-Control: public, max-age=2592000
+
+/*.jpeg
+  Cache-Control: public, max-age=2592000
+
+/*.png
+  Cache-Control: public, max-age=2592000
+
+/*.gif
+  Cache-Control: public, max-age=2592000
+
+/*.webp
+  Cache-Control: public, max-age=2592000
+
+/*.svg
+  Cache-Control: public, max-age=2592000
+
+# Fonts - very long cache (1 year)
+/*.woff
+  Cache-Control: public, max-age=31536000
+
+/*.woff2
+  Cache-Control: public, max-age=31536000
+
+/*.ttf
+  Cache-Control: public, max-age=31536000
+
+/*.otf
+  Cache-Control: public, max-age=31536000
+
+# Manifest and browserconfig
+/manifest.json
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=604800
+
+/browserconfig.xml
+  Content-Type: application/xml
+  Cache-Control: public, max-age=604800
+
+# Security and robots files
+/robots.txt
+  Content-Type: text/plain
+  Cache-Control: public, max-age=86400
+
+/security.txt
+  Content-Type: text/plain
+  Cache-Control: public, max-age=86400
+
+/.well-known/security.txt
+  Content-Type: text/plain
+  Cache-Control: public, max-age=86400
+
+/humans.txt
+  Content-Type: text/plain
+  Cache-Control: public, max-age=604800
+
+# Sitemap
+/sitemap.xml
+  Content-Type: application/xml
+  Cache-Control: public, max-age=86400
+
+# Ads.txt
+/ads.txt
+  Content-Type: text/plain
+  Cache-Control: public, max-age=86400

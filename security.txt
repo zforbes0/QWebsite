@@ -1,0 +1,24 @@
+# security.txt for mindandmaterialstudio.com
+# RFC 9116 compliant security contact information
+# https://tools.ietf.org/rfc/rfc9116.txt
+
+# Primary security contact
+Contact: mailto:q@mindandmaterialstudio.com
+
+# Expiration date for this security.txt file (1 year from creation)
+Expires: 2026-09-19T00:00:00.000Z
+
+# Preferred languages for security reports
+Preferred-Languages: en
+
+# Canonical URL for this security.txt file
+Canonical: https://mindandmaterialstudio.com/.well-known/security.txt
+
+# Policy information
+Policy: https://mindandmaterialstudio.com/security-policy
+
+# Acknowledgments page (if implemented in future)
+# Acknowledgments: https://mindandmaterialstudio.com/security-acknowledgments
+
+# Digital signature (optional - would require PGP key)
+# Encryption: https://mindandmaterialstudio.com/pgp-key.txt

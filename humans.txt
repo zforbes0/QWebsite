@@ -1,0 +1,22 @@
+# humans.txt for mindandmaterialstudio.com
+# This file contains information about the people who created this website
+
+/* TEAM */
+Business Owner: Mind & Material Studio
+Contact: q@mindandmaterialstudio.com
+Location: Custom handcrafted gifts business
+Specialties: 3D printing, laser engraving, sublimation
+
+/* SITE */
+Last update: 2025/09/19
+Language: English
+Doctype: HTML5
+IDE: Various web development tools
+Standards: HTML5, CSS3, Responsive Design
+Components: Single-page static website
+Software: Modern web technologies
+
+/* THANKS */
+To all customers who appreciate handcrafted, personalized gifts
+To the open-source community for development tools and resources
+To web standards organizations for creating accessible web technologies

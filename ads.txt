@@ -1,0 +1,5 @@
+# ads.txt for mindandmaterialstudio.com
+# Authorized Digital Sellers declaration file
+
+# Currently no authorized advertising sellers
+# Contact for advertising inquiries: q@mindandmaterialstudio.com

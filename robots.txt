@@ -1,0 +1,20 @@
+# robots.txt for mindandmaterialstudio.com
+# This file tells web crawlers which parts of the site they can access
+
+# Allow all robots to crawl the entire site
+User-agent: *
+Allow: /
+
+# Block access to any potential sensitive directories
+# (Add more directories as needed for future development)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /.git/
+Disallow: /node_modules/
+
+# Reference to the XML sitemap
+Sitemap: https://mindandmaterialstudio.com/sitemap.xml
+
+# Crawl-delay (optional - sets delay between requests)
+# Crawl-delay: 1

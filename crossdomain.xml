@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- crossdomain.xml for mindandmaterialstudio.com -->
+<!-- Legacy Flash cross-domain policy file -->
+<!-- While Flash is deprecated, some legacy systems may still request this file -->
+
+<!DOCTYPE cross-domain-policy SYSTEM "http://www.adobe.com/xml/dtds/cross-domain-policy.dtd">
+<cross-domain-policy>
+
+  <!-- Restrict access to same domain only for security -->
+  <site-control permitted-cross-domain-policies="none"/>
+
+  <!-- If cross-domain access is needed, use specific allow-access-from entries -->
+  <!-- Example (commented out for security): -->
+  <!-- <allow-access-from domain="trusted-domain.com" secure="true"/> -->
+
+  <!-- Allow HTTP headers for CORS if needed -->
+  <!-- <allow-http-request-headers-from domain="*" headers="*" secure="false"/> -->
+
+</cross-domain-policy>

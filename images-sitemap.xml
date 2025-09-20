@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Hero Image -->
+  <url>
+    <loc>https://mindandmaterialstudio.com/</loc>
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/images/gallery01/mind-material-studio-workspace-dekalb-il.jpg</image:loc>
+      <image:title>Mind and Material Studio Custom Handcrafted Gift Workspace</image:title>
+      <image:caption>Mind and Material Studio custom handcrafted gift workspace showing 3D printing equipment, laser engraving tools, and finished products including D&D deck boxes and personalized items in DeKalb Illinois</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+  </url>
+
+  <!-- Gallery Images -->
+  <url>
+    <loc>https://mindandmaterialstudio.com/#gallery</loc>
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/images/gallery01/custom-3d-printed-dnd-dice-tower.jpg</image:loc>
+      <image:title>Custom 3D Printed D&D Dice Tower</image:title>
+      <image:caption>Custom 3D printed D&D dice tower with intricate dragon design and medieval castle architecture for tabletop gaming</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/images/gallery01/personalized-pet-memorial-plaque-laser-engraved.jpg</image:loc>
+      <image:title>Personalized Laser Engraved Pet Memorial Plaque</image:title>
+      <image:caption>Personalized laser engraved wooden memorial plaque with pet portrait and custom text for remembering beloved companion</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/images/gallery01/custom-anime-coffee-mug-sublimation-print.jpg</image:loc>
+      <image:title>Custom Sublimation Anime Coffee Mug</image:title>
+      <image:caption>Custom sublimation printed coffee mug with anime character artwork and vibrant colors for fan merchandise</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/images/gallery01/rpg-tavern-sign-laser-engraved-wood.jpg</image:loc>
+      <image:title>Custom RPG Tavern Sign</image:title>
+      <image:caption>Handcrafted wooden tavern sign with laser engraved fantasy text and weathered finish for RPG gaming room decoration</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/images/gallery01/custom-dnd-deck-box-3d-printed.jpg</image:loc>
+      <image:title>Custom 3D Printed D&D Deck Box</image:title>
+      <image:caption>3D printed custom D&D deck box with character class symbols and personalized nameplate for card storage and gaming</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/images/gallery01/pet-memorial-canvas-sublimation-print.jpg</image:loc>
+      <image:title>Custom Pet Memorial Canvas Print</image:title>
+      <image:caption>Personalized sublimation canvas print featuring custom pet portrait with rainbow bridge memorial design and loving tribute text</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/images/gallery01/anime-shrine-board-laser-engraved.jpg</image:loc>
+      <image:title>Custom Anime Shrine Board</image:title>
+      <image:caption>Custom laser engraved anime shrine board with character artwork and Japanese text for otaku room display and fandom celebration</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/images/gallery01/miniature-display-stand-3d-printed.jpg</image:loc>
+      <image:title>Custom 3D Printed Miniature Display Stand</image:title>
+      <image:caption>3D printed miniature display stand with tiered platforms for showcasing collectible figurines and painted gaming miniatures</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/images/gallery01/custom-memorial-tshirt-sublimation.jpg</image:loc>
+      <image:title>Custom Memorial T-Shirt</image:title>
+      <image:caption>Personalized sublimation t-shirt with custom graphic design featuring pet photo and memorial text for wearable tribute</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+  </url>
+
+  <!-- Video Poster Image -->
+  <url>
+    <loc>https://mindandmaterialstudio.com/#gallery</loc>
+    <image:image>
+      <image:loc>https://mindandmaterialstudio.com/assets/videos/video01_poster.jpg</image:loc>
+      <image:title>Mind and Material Studio Video Gallery Preview</image:title>
+      <image:caption>Video gallery preview showing custom handcrafted products and services from Mind and Material Studio</image:caption>
+      <image:geo_location>DeKalb, Illinois, United States</image:geo_location>
+      <image:license>https://mindandmaterialstudio.com/</image:license>
+    </image:image>
+  </url>
+
+</urlset>
