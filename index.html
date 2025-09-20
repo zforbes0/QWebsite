@@ -84,6 +84,13 @@
 		</script>
 		<style>
 
+		/* Standardized spacing between all scrolls */
+		.container.style1,
+		.container.default,
+		.container.columns {
+			margin-bottom: 0.5rem !important; /* Much tighter spacing between scrolls */
+		}
+
 		/* Scroll panel backgrounds replacing white panels */
 		.container.style1 > .wrapper,
 		.container.default > .wrapper,
@@ -119,7 +126,7 @@
 			transform: translateX(-50%) !important;
 			width: 72rem !important;
 			padding-top: 4rem !important; /* Add top padding to avoid rolled part */
-			padding-bottom: 10rem !important; /* Further extended bottom padding for gallery scroll */
+			padding-bottom: 12rem !important; /* Extended bottom padding by half inch for order/inquiries scroll */
 		}
 		#container03b > .wrapper {
 			background-image: url('assets/images/Scroll Panels.png') !important;
@@ -128,7 +135,7 @@
 			left: 50% !important;
 			transform: translateX(-50%) !important;
 			width: 72rem !important;
-			padding-top: 8rem !important; /* Further extended top padding for testimonials scroll */
+			padding-top: 10rem !important; /* Extended top padding by half inch for testimonials scroll */
 			padding-bottom: 12rem !important; /* Further extended bottom padding for testimonials scroll */
 		}
 
@@ -257,6 +264,20 @@
 		#text06,
 		#text07 {
 			text-align: center !important;
+		}
+
+		/* Ensure logo image displays fully within scroll and is centered */
+		#container01 #image04 {
+			max-width: none !important; /* Remove width constraint */
+			width: auto !important; /* Allow natural width */
+			text-align: center !important; /* Center the image */
+			margin: 0 auto !important; /* Center the container */
+		}
+		#container01 #image04 img {
+			max-width: 100% !important; /* Ensure image fits container */
+			height: auto !important; /* Maintain aspect ratio */
+			display: block !important; /* Block display for centering */
+			margin: 0 auto !important; /* Center the image */
 		}
 
 		/* Make form inputs semi-transparent to blend with scroll */
