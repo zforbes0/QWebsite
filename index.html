@@ -88,7 +88,7 @@
 		.container.style1,
 		.container.default,
 		.container.columns {
-			margin-bottom: 0.5rem !important; /* Much tighter spacing between scrolls */
+			margin-bottom: 0.5rem !important; /* Back to normal spacing */
 		}
 
 		/* Scroll panel backgrounds replacing white panels */
@@ -102,11 +102,11 @@
 			background-position: center !important;
 			border: none !important;
 			box-shadow: none !important;
-			width: 72rem !important;
+			width: 64.8rem !important; /* Reduced by 10% (72rem * 0.9) */
 			max-width: 95vw !important;
 			position: relative !important;
 			left: 50% !important;
-			transform: translateX(-50%) !important;
+			transform: translateX(-50%) !important; /* Removed scale, just center */
 			margin: 0 !important;
 		}
 
@@ -124,7 +124,7 @@
 			position: relative !important;
 			left: 50% !important;
 			transform: translateX(-50%) !important;
-			width: 72rem !important;
+			width: 64.8rem !important; /* Reduced by 10% */
 			padding-top: 4rem !important; /* Add top padding to avoid rolled part */
 			padding-bottom: 6rem !important; /* Reduced bottom padding by 1.5 inches */
 		}
@@ -134,7 +134,7 @@
 			position: relative !important;
 			left: 50% !important;
 			transform: translateX(-50%) !important;
-			width: 72rem !important;
+			width: 64.8rem !important; /* Reduced by 10% */
 			padding-top: 10rem !important; /* Extended top padding by half inch for testimonials scroll */
 			padding-bottom: 6rem !important; /* Reduced bottom padding by 1.5 inches */
 		}
@@ -154,6 +154,12 @@
 			max-width: none !important; /* Remove width constraint for gallery */
 			padding: 4rem 6rem !important; /* Adjust padding for gallery */
 		}
+
+		/* Scale down gallery images proportionally without breaking grid */
+		#container03b #gallery01 {
+			transform: scale(0.9) !important; /* Scale entire gallery down by 10% */
+		}
+
 
 		/* Center the video content in container03 */
 		#container03 > .wrapper > .inner {
@@ -178,7 +184,7 @@
 			position: relative !important;
 			left: 50% !important;
 			transform: translateX(-50%) !important;
-			width: 72rem !important;
+			width: 64.8rem !important; /* Reduced by 10% */
 			padding-top: 12rem !important; /* Further extended top padding (2.5 inches) */
 			padding-bottom: 8rem !important; /* Reduced bottom padding by 1.5 inches */
 		}
@@ -188,7 +194,7 @@
 			position: relative !important;
 			left: 50% !important;
 			transform: translateX(-50%) !important;
-			width: 72rem !important;
+			width: 64.8rem !important; /* Reduced by 10% */
 			padding-top: 12rem !important; /* Further extended top padding (2.5 inches) */
 			padding-bottom: 4rem !important; /* Reduced bottom padding by 1.5 inches */
 		}
@@ -201,7 +207,7 @@
 				position: relative !important;
 				left: 50% !important;
 				transform: translateX(-50%) !important;
-				width: 72rem !important;
+				width: 64.8rem !important; /* Reduced by 10% */
 				max-width: none !important; /* Override desktop max-width */
 				margin: 0 !important; /* Override desktop margin */
 				padding-top: 12rem !important; /* Extended top padding by half inch */
@@ -214,7 +220,7 @@
 			position: relative !important;
 			left: 50% !important;
 			transform: translateX(-50%) !important;
-			width: 72rem !important;
+			width: 64.8rem !important; /* Reduced by 10% */
 			max-width: none !important; /* Override desktop max-width */
 			margin: 0 !important; /* Override desktop margin */
 			padding-top: 12rem !important; /* Extended top padding by half inch */
