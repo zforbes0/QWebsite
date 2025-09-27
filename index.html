@@ -91,6 +91,11 @@
 			margin-bottom: 0.5rem !important; /* Back to normal spacing */
 		}
 
+		/* Offset page load position to center on logo and main heading */
+		body {
+			margin-top: -10rem !important; /* Move viewport down 2.5 inches on page load */
+		}
+
 		/* Scroll panel backgrounds replacing white panels */
 		.container.style1 > .wrapper,
 		.container.default > .wrapper,
@@ -160,6 +165,47 @@
 			transform: scale(0.9) !important; /* Scale entire gallery down by 10% */
 		}
 
+		/* Reduce size of Shopify product embeds in loot chest scrolls */
+		#embed05,
+		#embed03,
+		#embed02,
+		#embed01 {
+			transform: scale(0.75) !important; /* Scale down entire product embed by 25% */
+			transform-origin: top center !important; /* Scale from top center */
+		}
+
+		/* Reduce spacing between product embeds */
+		#embed05 {
+			margin-bottom: -6rem !important; /* First scroll - more separation between items */
+		}
+		#embed02 {
+			margin-bottom: -8rem !important; /* Second scroll - keep as is */
+		}
+		#embed03 {
+			margin-top: -6rem !important; /* First scroll second item - more separation */
+			margin-bottom: -4rem !important; /* Reduce height at bottom by 1 inch */
+		}
+		#embed01 {
+			margin-top: 0rem !important; /* Second scroll second item - moved back 2 inches */
+			margin-bottom: -4rem !important; /* Reduce height at bottom by 1 inch */
+		}
+
+		/* Remove empty space at bottom of Shopify embeds */
+		#embed05 iframe,
+		#embed03 iframe,
+		#embed02 iframe,
+		#embed01 iframe {
+			margin-bottom: -2rem !important; /* Eliminate bottom spacing within embed */
+		}
+
+		/* Target the embed containers themselves */
+		#embed05,
+		#embed03,
+		#embed02,
+		#embed01 {
+			overflow: hidden !important; /* Hide any overflow that might create spacing */
+		}
+
 
 		/* Center the video content in container03 */
 		#container03 > .wrapper > .inner {
@@ -186,7 +232,7 @@
 			transform: translateX(-50%) !important;
 			width: 64.8rem !important; /* Reduced by 10% */
 			padding-top: 12rem !important; /* Further extended top padding (2.5 inches) */
-			padding-bottom: 8rem !important; /* Reduced bottom padding by 1.5 inches */
+			padding-bottom: -12rem !important; /* Reduced by 5 inches from bottom */
 		}
 		#container07b > .wrapper {
 			background-image: url('assets/images/Scroll Panels.png') !important;
@@ -196,7 +242,7 @@
 			transform: translateX(-50%) !important;
 			width: 64.8rem !important; /* Reduced by 10% */
 			padding-top: 12rem !important; /* Further extended top padding (2.5 inches) */
-			padding-bottom: 4rem !important; /* Reduced bottom padding by 1.5 inches */
+			padding-bottom: -16rem !important; /* Reduced by 5 inches from bottom */
 		}
 
 		/* Ensure header scroll is also centered and override desktop styling */
@@ -225,6 +271,17 @@
 			margin: 0 !important; /* Override desktop margin */
 			padding-top: 12rem !important; /* Extended top padding by half inch */
 			padding-bottom: 8rem !important; /* Reduced bottom padding by 1.5 inches */
+		}
+
+		/* Increase font size for all text in first scroll by 2pt */
+		#container01 h1,
+		#container01 h2,
+		#container01 p,
+		#container01 .service-text,
+		#container01 .service-panel h3,
+		#container01 .service-panel p,
+		#container01 .service-panel .turnaround {
+			font-size: calc(1em + 2pt) !important;
 		}
 
 		/* Center the testimonials slideshow content */
@@ -1233,8 +1290,7 @@
 					<div id="footer-links" style="text-align: center; padding: 2rem 0; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 2rem;">
 						<p style="margin: 0; font-size: 0.9rem; color: #999;">
 							© 2024 Mind & Material Studio. All rights reserved. |
-							<a href="privacy-policy.html" style="color: #F0BD07; text-decoration: none;">Privacy Policy</a> |
-							<a href="cookie-policy.html" style="color: #F0BD07; text-decoration: none;">Cookie Policy</a>
+							<a href="privacy-policy.html" style="color: #F0BD07; text-decoration: none;">Privacy/Cookie Policy</a>
 						</p>
 					</div>
 				</div>
